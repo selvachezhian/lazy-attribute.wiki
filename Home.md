@@ -1,1 +1,1 @@
-Welcome to the lazy-attribute wiki!
+#Lazy Attribute
