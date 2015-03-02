@@ -7,3 +7,5 @@ This gem provides a simple and extremely flexible way to use most frequent find_
 [[Create Missing Record]]
 
 [[Raise RecordNotFound Exception]]
+
+[[Raise Exception - while creating Missing Record]]
