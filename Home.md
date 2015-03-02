@@ -5,3 +5,5 @@ This gem provides a simple and extremely flexible way to use most frequent find_
 [[Basic Usage]]
 
 [[Create Missing Record]]
+
+[[Raise RecordNotFound Exception]]
